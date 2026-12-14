@@ -10,7 +10,7 @@ gio_hang = {}  # mã món -> số lượng trong giỏ
 
 
 def them_vao_gio(ma_mon, so_luong):
-        for m in mon:
+    for m in mon:
         if m["ma"] == ma_mon:
             moi = gio_hang.get(ma_mon, 0) + so_luong
             if moi > m["con_lai"]:
