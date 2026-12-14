@@ -21,7 +21,14 @@ def them_vao_gio(ma_mon, so_luong):
 
 
 def xem_gio_hang():
-    pass
+    tong = 0
+    for ma, sl in gio_hang.items():
+        for m in mon:
+            if m["ma"] == ma:
+                thanh_tien = m["gia"] * sl
+                print(f'{m["ten"]} x{sl}: {thanh_tien}')
+                tong += thanh_tien
+    return tong
 
 
 def thanh_toan(tien_khach_dua):
