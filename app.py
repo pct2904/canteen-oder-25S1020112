@@ -6,7 +6,15 @@ mon = [
 ]
 gio_hang = {} # mã món -> số lượng trong giỏ
 def them_vao_gio(ma_mon, so_luong):
-pass
+def them_vao_gio(ma_mon, so_luong):
+    for m in mon:
+        if m["ma"] == ma_mon:
+            moi = gio_hang.get(ma_mon, 0) + so_luong
+            if moi > m["con_lai"]:
+                return False
+            gio_hang[ma_mon] = moi
+            return True
+    return False
 def xem_gio_hang():
 pass
 def thanh_toan(tien_khach_dua):
